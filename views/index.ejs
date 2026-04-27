@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="/snipinsta-logo.svg" />
+    <link rel="shortcut icon" href="/snipinsta-logo.svg" />
+    <link rel="apple-touch-icon" href="/snipinsta-logo.svg" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-platform="instagram">
+    <%- include("partials/header") %>
+
+    <main class="container">
+      <section class="hero" id="heroSection">
+        <div class="heroAccent"></div>
+        <p class="badge" id="heroBadge">Instagram All Downloader</p>
+        <h1 id="heroTitle">Paste any public Instagram link and download automatically.</h1>
+        <p class="subtext" id="heroSubtext">
+          Snipinsta now supports Instagram, Facebook, and YouTube with platform-aware previews and themed downloader experiences.
+        </p>
+        <div class="heroPlatforms">
+          <span class="heroPlatformChip">Instagram theme</span>
+          <span class="heroPlatformChip">Facebook blue mode</span>
+          <span class="heroPlatformChip">YouTube quality downloads</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <form id="previewForm" class="form">
+          <label for="url" id="urlLabel">Instagram Link</label>
+          <div class="inputRow">
+            <input
+              id="url"
+              name="url"
+              type="url"
+              placeholder="https://www.instagram.com/..."
+              required
+            />
+            <button type="submit" id="submitBtn">Get Preview</button>
+          </div>
+          <p class="modeNote" id="modeNote"></p>
+        </form>
+
+        <p id="status" class="status"></p>
+        <div id="previewGrid" class="grid"></div>
+      </section>
+
+      <section class="seoSection">
+        <div class="seoIntro">
+          <p class="seoEyebrow">Snipinsta Guide</p>
+          <h2>Snipinsta - Free Instagram, Facebook & YouTube Downloader</h2>
+          <p>
+            Snipinsta is a fast, free, and secure social media downloader that lets
+            you download public photos, videos, reels, shorts, and platform media
+            from Instagram, Facebook, and YouTube.
+          </p>
+          <p>
+            Paste a supported link, preview it instantly, and download it directly to
+            your device with a UI that matches each platform.
+          </p>
+        </div>
+
+        <div class="seoGrid">
+          <article class="seoCard">
+            <h3>What You Can Download</h3>
+            <ul class="seoList">
+              <li>Instagram posts, reels, and public profiles</li>
+              <li>Facebook videos and reels with quality choices</li>
+              <li>YouTube videos, shorts, and audio with quality selection</li>
+              <li>Media previews before download</li>
+            </ul>
+            <p>No app install. No extra software. Just paste and download.</p>
+          </article>
+
+          <article class="seoCard">
+            <h3>How Snipinsta Works</h3>
+            <ol class="seoSteps">
+              <li>Choose the platform from the navbar dropdown.</li>
+              <li>Paste the public social media link.</li>
+              <li>Let Snipinsta detect the content automatically.</li>
+              <li>Preview and download the quality you want.</li>
+            </ol>
+            <p>Fast, visual, and built for mobile-friendly use.</p>
+          </article>
+        </div>
+
+        <div class="seoCard featureCard">
+          <h3>Why Use Snipinsta</h3>
+          <div class="featureGrid">
+            <div>
+              <h4>Platform-Specific UI</h4>
+              <p>Instagram, Facebook, and YouTube each get their own visual style.</p>
+            </div>
+            <div>
+              <h4>Quality-Based Downloads</h4>
+              <p>YouTube and Facebook previews expose direct quality options where available.</p>
+            </div>
+            <div>
+              <h4>Responsive Experience</h4>
+              <p>The downloader stays usable across desktop and mobile screens.</p>
+            </div>
+            <div>
+              <h4>Public-Link Workflow</h4>
+              <p>Paste supported public links and preview without creating an account.</p>
+            </div>
+          </div>
+        </div>
+
+        <article class="seoCard disclaimerCard">
+          <h3>Disclaimer</h3>
+          <p>
+            Snipinsta is an independent tool and is not affiliated with Instagram,
+            Meta, Facebook, YouTube, or Google. Users must respect copyright and
+            privacy rights when downloading content.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <%- include("partials/footer") %>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

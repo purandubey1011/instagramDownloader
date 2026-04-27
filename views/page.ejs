@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="/snipinsta-logo.svg" />
+    <link rel="shortcut icon" href="/snipinsta-logo.svg" />
+    <link rel="apple-touch-icon" href="/snipinsta-logo.svg" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <%- include("partials/header") %>
+
+    <main class="container pageContainer">
+      <section class="pageHero">
+        <p class="badge"><%= eyebrow %></p>
+        <h1><%= heading %></h1>
+        <p class="subtext"><%= intro %></p>
+      </section>
+
+      <section class="pageContentWrap">
+        <% sections.forEach((section) => { %>
+          <article class="pageCard">
+            <h2><%= section.title %></h2>
+            <% section.paragraphs.forEach((paragraph) => { %>
+              <p><%= paragraph %></p>
+            <% }) %>
+            <% if (section.list && section.list.length) { %>
+              <ul class="seoList">
+                <% section.list.forEach((item) => { %>
+                  <li><%= item %></li>
+                <% }) %>
+              </ul>
+            <% } %>
+          </article>
+        <% }) %>
+      </section>
+    </main>
+
+    <%- include("partials/footer") %>
+  </body>
+</html>
